@@ -1,0 +1,13 @@
+class SevenDivisionError(Exception):
+  pass
+ # def __init__(self):
+  #  print("Not Divisible by Seven")
+try:
+  num1 = int(input("Enter Numerator:"))
+  num2 = int(input("Enter denominator:"))
+  if num2 == 7:
+    raise SevenDivisionError("Not divisible by zero")
+  div = num1/num2
+  print("divi is",div)
+except (ZeroDivisionError,SevenDivisionError) as var:
+  print(var)
